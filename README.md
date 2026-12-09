@@ -3,8 +3,7 @@
 Research artifacts for **Adversarial Attack and Defense Methods for Software-Defined Networks**.
 This release contains the authors' SKBS-A attack, seven simplified neural detectors,
 ordinary adversarial-training control and consistency-regularized defense, and recorded
-InSDN / ASEADOS-SDN-IoT experimental outputs. This is an exploratory research release,
-not a production IDS or a packet-level attack implementation.
+InSDN / ASEADOS-SDN-IoT experimental outputs. 
 
 ## Contents
 - `code/`: train-only preprocessing, window loader, seven simplified model implementations.
