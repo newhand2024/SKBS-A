@@ -1,23 +1,28 @@
 [
   {
+    "path": ".gitattributes",
+    "bytes": 148,
+    "sha256": "84f82bf5f5906feca55689902c60370ae306c6d233acaac93829077d1422e909"
+  },
+  {
     "path": ".gitignore",
-    "bytes": 67,
-    "sha256": "50b0585ab26375705c0159d9088c88e7ae36ca1f0e64f745a9fe5590edbd0135"
+    "bytes": 59,
+    "sha256": "8b1cbe2edb758f00f2095b304429eeef2c0deae256677b5f922c42b6da12f8e2"
   },
   {
     "path": "PROVENANCE.json",
-    "bytes": 363,
-    "sha256": "255012cf7a4a8f1cf6081ac01ba51c7f1a40718c84d713545cfbc4512d1344d4"
+    "bytes": 353,
+    "sha256": "322d02cc6cd6d21a5e3eee6cbe63043e88421c6a4b959310316a1945c6dfa637"
   },
   {
     "path": "README.md",
-    "bytes": 5521,
-    "sha256": "d552a4f5a318579c31f625c5cac9d1c3734fd0092977cc6a5302539df55a031d"
+    "bytes": 5441,
+    "sha256": "ec0469a8743d3a725202435b8fc8e015446a710bbd5b460d769af716ac6494db"
   },
   {
     "path": "requirements.txt",
-    "bytes": 68,
-    "sha256": "0d5c0d893a94da8f2145b74652da2471ffe6925f04c9fb3cd38c6857038b81a6"
+    "bytes": 63,
+    "sha256": "d0d5200fe69f8bb9056e7549d5cf3cdc3725a69b8d784cbcf46818ed9b8ccd5d"
   },
   {
     "path": "checkpoints/aseados_ae_lstm_lambda0.5.pt",
@@ -161,28 +166,28 @@
   },
   {
     "path": "code/prepare_aseados.py",
-    "bytes": 21007,
-    "sha256": "603f3b5ff0426fb5fe6c1eaaea9d62bc0409d2438e8c3b5cdc36f3084d88bea6"
+    "bytes": 20512,
+    "sha256": "e728a2e4efbe453762db064f46a97c148b2129fe0e9e8e494fe80fc82ade61f1"
   },
   {
     "path": "code/prepare_insdn.py",
-    "bytes": 20970,
-    "sha256": "86a586f083e9f63d109c39c217e2637ca0b07a238d9238a0aa57c3da18785ee2"
+    "bytes": 20475,
+    "sha256": "daa619ce7b7885f537ab244a526a20f90a186d065d4f37ee7dc9812ab80213ed"
   },
   {
     "path": "code/resnet_mamba.py",
-    "bytes": 5253,
-    "sha256": "7a1886e78fbf65dc04e19c76f01528a92266968abae2629bdcff89a2dd077343"
+    "bytes": 5106,
+    "sha256": "82798445b9dfb5be3fd2da31c901605805a218f44d241e8c0c2ab6b23c9d0764"
   },
   {
     "path": "code/train_aseados.py",
-    "bytes": 6487,
-    "sha256": "c19d942ff650ce6055dda1d5ffd105c22970ef4f96a136d88a8ad71a2be52251"
+    "bytes": 6429,
+    "sha256": "5202b028ed32650e8858b5bd5e6d36947612c6f936b501693babd411b6b836c8"
   },
   {
     "path": "code/train_insdn.py",
-    "bytes": 6467,
-    "sha256": "c7532e7d32b6b18aa2db6f9e905f64973067b87334c131500d51e6ae86b4e849"
+    "bytes": 6409,
+    "sha256": "d1f07512b56364850d59252bac4f03188e6ce44d8555d968f3374c64e4aa5259"
   },
   {
     "path": "code/window_dataset.py",
@@ -261,8 +266,8 @@
   },
   {
     "path": "scripts/evaluate_transfer.py",
-    "bytes": 5903,
-    "sha256": "5bd6d7b6e4221b9c303aa88e277dfaaa20d09514f50d672cc6b6510191b3e290"
+    "bytes": 5829,
+    "sha256": "cf859dd04f508a559aa0919a0ef9888861353f6cdeb2d337ac4a629917b63dec"
   },
   {
     "path": "scripts/init_workspace.py",
@@ -276,13 +281,13 @@
   },
   {
     "path": "scripts/search_attack.py",
-    "bytes": 10994,
-    "sha256": "aed5ec43e462bf8b23485de69340d089cb2a50f9379d7da6d2dd2770bf12b603"
+    "bytes": 10845,
+    "sha256": "1f41e5c06fc4cac2ff5bf8facb56cc91341c2f52494a713dba00f46a9e44a51a"
   },
   {
     "path": "scripts/train_defense.py",
-    "bytes": 10099,
-    "sha256": "066790b3bc5ca0aa10e3783467b0069935ebc96d8c33e09e6f9b8de41bf626f3"
+    "bytes": 9979,
+    "sha256": "ca57421318c9792295979d26376d8beb347f1cb64c08c0e21ee19811830a0835"
   },
   {
     "path": "scripts/verify_results.py",
@@ -291,13 +296,13 @@
   },
   {
     "path": "metadata/aseados/selected_features.json",
-    "bytes": 965,
-    "sha256": "d4f2bf14e35311148e7a54ee0041132de4d33b1765bf45ac40bcece359500d20"
+    "bytes": 917,
+    "sha256": "bbebddbeb0ae571e05f6409e321e88a2c431f4446164dac5d75f40ad34207f15"
   },
   {
     "path": "metadata/aseados/split_manifest.json",
-    "bytes": 33118,
-    "sha256": "f53c9ef0c13e4907bd594d7f0b1fa00dd5052358f037f576717a20dedaa1b600"
+    "bytes": 32003,
+    "sha256": "c47b655f7eaf8c8cd593b8ff7f9e022fbf2766067359eb1c8ca5f8e5079037ac"
   },
   {
     "path": "metadata/insdn/metasploitable_2_train_indices.npy",
@@ -316,13 +321,13 @@
   },
   {
     "path": "metadata/insdn/selected_features.json",
-    "bytes": 930,
-    "sha256": "7bd56cd76328339fae15e5070c8eeec2bfbbf78db34185de2bfedc9099313716"
+    "bytes": 884,
+    "sha256": "717f4ecdd0cadaab49b1f4d208b6aa271b8a3ec73d0f4870e95a5e8dfa7ffb2b"
   },
   {
     "path": "metadata/insdn/split_manifest.json",
-    "bytes": 36158,
-    "sha256": "b6c4c86b95a68887418454fc83837d35908a9219f9bb123ba67f3b927169b7e8"
+    "bytes": 34911,
+    "sha256": "74fdba6c67265b4bbd71fa6b6ab945a817eefa828c0cb91dfa1f62b6e6b90162"
   },
   {
     "path": "results/attack/aseados_Bot_development_indices.npy",
@@ -366,8 +371,8 @@
   },
   {
     "path": "results/attack/aseados_test_predictions.csv",
-    "bytes": 5378310,
-    "sha256": "cdd6b355e7bb607b1e3b42b515d75d0f7c89c23effe46317a09a38de08ef8cce"
+    "bytes": 5364908,
+    "sha256": "53c09d56ddbcee7e0b884d45a55026d387fb579ce82dfaac4f2f6dce3b574dc5"
   },
   {
     "path": "results/attack/insdn_BFA_development_indices.npy",
@@ -411,13 +416,13 @@
   },
   {
     "path": "results/attack/insdn_test_predictions.csv",
-    "bytes": 4016482,
-    "sha256": "3cae28bad19c3db99e83a8e93eb58275ef944dc724b4ff9b817a51dc9be31b82"
+    "bytes": 4006295,
+    "sha256": "1441a84696a785d47ab4b7d80d53d552f7b6266517de473fff15c04725417fc3"
   },
   {
     "path": "results/attack/report.json",
-    "bytes": 399411,
-    "sha256": "44adf2f7859c5399be035f12a75baa02278048fe1be7d33cecb370153ef1f363"
+    "bytes": 386265,
+    "sha256": "965d0c5d587aa899973a78b6075e7dcc75310c092a42656dbb9f9bae5e6f38be"
   },
   {
     "path": "results/defense/aseados_predictions.npz",
@@ -441,13 +446,13 @@
   },
   {
     "path": "results/defense/metrics.csv",
-    "bytes": 5699,
-    "sha256": "a87ad929e8abf1b68e9f9c8ef32405fa4892faea1edf042ffb514e4b9d1f723e"
+    "bytes": 5642,
+    "sha256": "f4c4a9406a7dc0faeec8c2d30e54d97dd2abfe2a7283cdce95f8d5eb640299a1"
   },
   {
     "path": "results/defense/report.json",
-    "bytes": 1823500,
-    "sha256": "b4536e931f2b38e82775fd5b87d86f9ed8f62692841245972851bb212ea7df0a"
+    "bytes": 1770158,
+    "sha256": "edabc6b7c9c6dee66bae4b0552cf3a58f717359cba32848946a682f269bfc593"
   },
   {
     "path": "results/transfer/aseados_predictions.npz",
@@ -461,12 +466,12 @@
   },
   {
     "path": "results/transfer/metrics.csv",
-    "bytes": 1222,
-    "sha256": "b6bcf0c201e5d7dbfe0e7807fb6133edf68e6f0dc38752848d27793e70f9827d"
+    "bytes": 1207,
+    "sha256": "9b4348c1279cf7098fdc0c038ba9087ab1d068c07275b9faadc03b73952e90a8"
   },
   {
     "path": "results/transfer/report.json",
-    "bytes": 32581,
-    "sha256": "33e2376e58b1773165b0657619120ddd4ed309b6723bbd69d90b5ae7a0cf1146"
+    "bytes": 31449,
+    "sha256": "242f2aa4bd9ea5082226d7b8a72949c975717b6cfd5b74ed095c3960d3cff04b"
   }
 ]
