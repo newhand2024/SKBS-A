@@ -1,0 +1,11 @@
+{
+  "attack": {
+    "original_report_sha256": "965d0c5d587aa899973a78b6075e7dcc75310c092a42656dbb9f9bae5e6f38be"
+  },
+  "transfer": {
+    "original_report_sha256": "242f2aa4bd9ea5082226d7b8a72949c975717b6cfd5b74ed095c3960d3cff04b"
+  },
+  "defense": {
+    "original_report_sha256": "edabc6b7c9c6dee66bae4b0552cf3a58f717359cba32848946a682f269bfc593"
+  }
+}

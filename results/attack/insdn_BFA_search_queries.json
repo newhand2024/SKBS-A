@@ -1,0 +1,3199 @@
+[
+  {
+    "features": [],
+    "size": 0,
+    "FN": 0,
+    "mean_attack_probability": 0.9997644424438477,
+    "first_phase": "baseline"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts"
+    ],
+    "size": 1,
+    "FN": 35,
+    "mean_attack_probability": 0.0034577453043311834,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0034760215785354376,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Bwd Pkt Len Min"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0008658096194267273,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Bwd IAT Min"
+    ],
+    "size": 2,
+    "FN": 33,
+    "mean_attack_probability": 0.07208098471164703,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Pkt Len Min"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0008085065055638552,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Fwd Pkt Len Min"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0034577453043311834,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0031620238441973925,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Pkt Len Max",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0020443061366677284,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Pkt Len Mean",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0018633416621014476,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Pkt Len Var",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.00236917519941926,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Down/Up Ratio"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0016673573991283774,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Bwd Pkt Len Mean",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0011638975702226162,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "TotLen Bwd Pkts",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0012455653632059693,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Bwd Pkt Len Max",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0017843974055722356,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Fwd IAT Min"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.003660131013020873,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Fwd Pkt Len Mean",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0014493506168946624,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Flow Byts/s"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.00215625180862844,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Bwd Pkt Len Std",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0013568283757194877,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.001755181117914617,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Fwd Pkt Len Max",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0015053338138386607,
+    "first_phase": "pooled_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Fwd IAT Std"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0036011645570397377,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.002547428710386157,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.002259675646200776,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Fwd IAT Tot"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0036434351932257414,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Flow IAT Max"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0033988566137850285,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Flow Pkts/s"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.00362243689596653,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Flow IAT Mean"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.003760776249691844,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Flow IAT Std"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0025247365701943636,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Tot Bwd Pkts",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0031540151685476303,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0014792063739150763,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Bwd IAT Tot"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.003578068921342492,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Bwd IAT Mean"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.003524191677570343,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Bwd IAT Std"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.00984854158014059,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Idle Mean"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0034577453043311834,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Active Max"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0034577453043311834,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Active Min"
+    ],
+    "size": 2,
+    "FN": 35,
+    "mean_attack_probability": 0.0034577453043311834,
+    "first_phase": "stratified_greedy"
+  },
+  {
+    "features": [
+      "Bwd Header Len"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997332096099854,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997365474700928,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Tot Bwd Pkts"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997567534446716,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997696876525879,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Flow IAT Mean"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997637867927551,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Flow Pkts/s"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997662305831909,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Flow IAT Max"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997644424438477,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Flow IAT Std"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997596740722656,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd IAT Mean"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997686147689819,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd IAT Tot"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997631907463074,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd IAT Std"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997746348381042,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Tot Fwd Pkts"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.999768853187561,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Header Len"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997246861457825,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd IAT Tot"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997921586036682,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Act Data Pkts"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997437596321106,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd IAT Std"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997640252113342,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Active Max"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997644424438477,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Active Min"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997644424438477,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Idle Mean"
+    ],
+    "size": 1,
+    "FN": 0,
+    "mean_attack_probability": 0.9997644424438477,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "TotLen Fwd Pkts"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9996967911720276,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Tot Bwd Pkts"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997227191925049,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Fwd Pkts/s"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997386336326599,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Flow IAT Mean"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997318983078003,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Flow Pkts/s"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997363686561584,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Flow IAT Max"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997321963310242,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Flow IAT Std"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997274279594421,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Bwd IAT Mean"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997403025627136,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Bwd IAT Tot"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997323155403137,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Bwd IAT Std"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997485280036926,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Tot Fwd Pkts"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997396469116211,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9996764063835144,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Fwd IAT Tot"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997691512107849,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997056126594543,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Fwd IAT Std"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997332692146301,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Active Max"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997332096099854,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Active Min"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997332096099854,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Idle Mean"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997332096099854,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9996855854988098,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Tot Bwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997122883796692,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997276067733765,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Flow IAT Mean",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997231364250183,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Flow Pkts/s",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997273087501526,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Flow IAT Max",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997231364250183,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Flow IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997186064720154,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd IAT Mean",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997325539588928,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd IAT Tot",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997237920761108,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.99974125623703,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997328519821167,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Header Len",
+      "Fwd IAT Tot"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997674226760864,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Header Len",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.999699056148529,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Header Len",
+      "Fwd IAT Std"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.999724805355072,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Header Len",
+      "Active Max"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997246861457825,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Header Len",
+      "Active Min"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997246861457825,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Header Len",
+      "Idle Mean"
+    ],
+    "size": 2,
+    "FN": 0,
+    "mean_attack_probability": 0.9997246861457825,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0017549835611134768,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0014796610921621323,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0022567221894860268,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Tot Bwd Pkts",
+      "Init Bwd Win Byts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001800348749384284,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0013165019918233156,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0018018620321527123,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0018008736660704017,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Flow IAT Max"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0017134207300841808,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Flow IAT Std"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0016222348203882575,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Bwd IAT Mean"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0018220060737803578,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Bwd IAT Tot"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0018466130131855607,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Bwd IAT Std"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.002150794956833124,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001629168982617557,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Fwd Header Len"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0017176668625324965,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Fwd IAT Tot"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001863230369053781,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001677611842751503,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Fwd IAT Std"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001824170583859086,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Active Max"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001755181117914617,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Active Min"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001755181117914617,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Init Bwd Win Byts",
+      "Idle Mean"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001755181117914617,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Tot Bwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001518012722954154,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Tot Bwd Pkts",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.002227791817858815,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001506291446276009,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001517491415143013,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0014386833645403385,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0013991018058732152,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Mean"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001543091144412756,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Tot"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001568603329360485,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Std"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0017107618041336536,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0014071817276999354,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0013942281948402524,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd IAT Tot"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0015735563356429338,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0014447257854044437,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd IAT Std"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0015479419380426407,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Active Max"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0014792063739150763,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Active Min"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0014792063739150763,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Idle Mean"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0014792063739150763,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Flow IAT Mean",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0023527909070253372,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Flow Pkts/s",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.00232904776930809,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0022111497819423676,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.001958691282197833,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Bwd IAT Mean",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0023393842857331038,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Bwd IAT Tot",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.002367756562307477,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Bwd IAT Std",
+      "Tot Fwd Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0035392928402870893,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0020861029624938965,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd IAT Tot"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.0023858090862631798,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.00203460780903697,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd IAT Std"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.002364956308156252,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Active Max"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.002259675646200776,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Active Min"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.002259675646200776,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Idle Mean"
+    ],
+    "size": 3,
+    "FN": 35,
+    "mean_attack_probability": 0.002259675646200776,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013159830123186111,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013898600591346622,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001391154364682734,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Tot Bwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013700766721740365,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001332752639427781,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013474852312356234,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001283392310142517,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0012914584949612617,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Mean"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013723854208365083,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Tot"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.00139212841168046,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0015115371206775308,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013001167681068182,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0012680102372542024,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd IAT Tot"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0014059587847441435,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013316338881850243,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013651009649038315,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Active Max"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013165019918233156,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Active Min"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013165019918233156,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Idle Mean"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013165019918233156,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Tot Bwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001444383873604238,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Tot Bwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001434252131730318,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean",
+      "Flow IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001413696096278727,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0014160675927996635,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s",
+      "Flow IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0014321323251351714,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0014290809631347656,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Flow IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001361484406515956,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013599073281511664,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Bwd IAT Mean"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0014632984530180693,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Bwd IAT Tot"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001487496541813016,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Bwd IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0016260832780972123,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Tot Fwd Pkts"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013548448914662004,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001337153255008161,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd IAT Tot"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0014902708353474736,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0014132845681160688,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0014598900452256203,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Active Max"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013991018058732152,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Active Min"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013991018058732152,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Idle Mean"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013991018058732152,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Mean",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001457381178624928,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Tot",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0014791860012337565,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0016175570199266076,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013378967996686697,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Fwd IAT Tot"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.001467706635594368,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013887250097468495,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Fwd IAT Std"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0014590737409889698,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Active Max"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013942281948402524,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Active Min"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013942281948402524,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Idle Mean"
+    ],
+    "size": 4,
+    "FN": 35,
+    "mean_attack_probability": 0.0013942281948402524,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012814801884815097,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012910242658108473,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012659075437113643,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Tot Bwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013349187793210149,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Tot Bwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013473983854055405,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Tot Bwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013248241739347577,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean",
+      "Flow IAT Max"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012993322452530265,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean",
+      "Flow IAT Std"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013068499974906445,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean",
+      "Fwd Header Len"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012822812423110008,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s",
+      "Flow IAT Max"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013133023167029023,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s",
+      "Flow IAT Std"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.001322062686085701,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s",
+      "Fwd Header Len"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012965030036866665,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Flow IAT Std"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012586269294843078,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Bwd IAT Mean"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013361831661313772,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Bwd IAT Tot"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013547734124585986,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Bwd IAT Std"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0014714532298967242,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Tot Fwd Pkts"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.001265552593395114,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Header Len"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012383750872686505,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd IAT Tot"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013675311347469687,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012974194251000881,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd IAT Std"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.001331977779045701,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Active Max"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.001283392310142517,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Active Min"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.001283392310142517,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Idle Mean"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.001283392310142517,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Bwd IAT Mean"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013476371532306075,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Bwd IAT Tot"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013678711839020252,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Bwd IAT Std"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.001487839501351118,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Tot Fwd Pkts"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012888830387964845,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012428804766386747,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd IAT Tot"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013806490460410714,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013259535189718008,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd IAT Std"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013364626793190837,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Active Max"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012914584949612617,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Active Min"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012914584949612617,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Idle Mean"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012914584949612617,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Mean",
+      "Fwd Header Len"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013223480200394988,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Tot",
+      "Fwd Header Len"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.001341423369012773,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0014583758311346173,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012576470617204905,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Fwd IAT Tot"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0013414103304967284,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012874306412413716,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Fwd IAT Std"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.001317115151323378,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Active Max"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012680102372542024,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Active Min"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012680102372542024,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Fwd Header Len",
+      "Idle Mean"
+    ],
+    "size": 5,
+    "FN": 35,
+    "mean_attack_probability": 0.0012680102372542024,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012350128963589668,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.001239244476892054,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "Bwd Header Len",
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012483977479860187,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Tot Bwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012930684024468064,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Tot Bwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012989564565941691,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Tot Bwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0013154627522453666,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean",
+      "Flow IAT Max",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012528899824246764,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean",
+      "Flow IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012556876754388213,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Mean",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012697099009528756,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s",
+      "Flow IAT Max",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012654269812628627,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s",
+      "Flow IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012702689273282886,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow Pkts/s",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012854075757786632,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Flow IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012142066843807697,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Bwd IAT Mean",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012903108727186918,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Bwd IAT Tot",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0013083645608276129,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Bwd IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0014255736023187637,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012263363460078835,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Header Len",
+      "Fwd IAT Tot"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0013077259063720703,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Header Len",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012578213354572654,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Header Len",
+      "Fwd IAT Std"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012874376261606812,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Header Len",
+      "Active Max"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012383750872686505,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Header Len",
+      "Active Min"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012383750872686505,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Max",
+      "Fwd Header Len",
+      "Idle Mean"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012383750872686505,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Bwd IAT Mean",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012979002203792334,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Bwd IAT Tot",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0013172958279028535,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Bwd IAT Std",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0014370644930750132,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012418742990121245,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Header Len",
+      "Fwd IAT Tot"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0013160414528101683,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Header Len",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012818113900721073,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Header Len",
+      "Fwd IAT Std"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012885251780971885,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Header Len",
+      "Active Max"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012428804766386747,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Header Len",
+      "Active Min"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012428804766386747,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Flow IAT Std",
+      "Fwd Header Len",
+      "Idle Mean"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012428804766386747,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Mean",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0013149082660675049,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Tot",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0013329735957086086,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Bwd IAT Std",
+      "Tot Fwd Pkts",
+      "Fwd Header Len"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.001455581746995449,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len",
+      "Fwd IAT Tot"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0013283367734402418,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len",
+      "Fwd Act Data Pkts"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012883063172921538,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len",
+      "Fwd IAT Std"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0013057513860985637,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len",
+      "Active Max"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012576470617204905,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len",
+      "Active Min"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012576470617204905,
+    "first_phase": "stratified_beam"
+  },
+  {
+    "features": [
+      "TotLen Fwd Pkts",
+      "Fwd Pkts/s",
+      "Init Bwd Win Byts",
+      "Tot Fwd Pkts",
+      "Fwd Header Len",
+      "Idle Mean"
+    ],
+    "size": 6,
+    "FN": 35,
+    "mean_attack_probability": 0.0012576470617204905,
+    "first_phase": "stratified_beam"
+  }
+]

@@ -1,0 +1,1133 @@
+{
+  "status": "complete",
+  "method": "frozen CNN-LSTM per-class top20 stratified KS beam subsets at maximum budget6; transfer unchanged to six clean-trained target models, no search/retraining",
+  "source_report_sha256": "965d0c5d587aa899973a78b6075e7dcc75310c092a42656dbb9f9bae5e6f38be",
+  "threshold": 0.5,
+  "F1": "attack class, not macro",
+  "limitations": [
+    "offline true-class-conditioned intervention",
+    "historically reused test data; exploratory",
+    "same-source simplified models",
+    "overlapping windows correlated",
+    "no packet feasibility or attacker-control verification",
+    "FNR includes preexisting false negatives"
+  ],
+  "datasets": {
+    "insdn": {
+      "status": "complete",
+      "test_n": 10183,
+      "attack_n": 8109,
+      "normal_n": 2074,
+      "class_counts": {
+        "DoS": 1485,
+        "Normal": 2074,
+        "Probe": 2937,
+        "DDoS": 3651,
+        "BFA": 36
+      },
+      "manifest_sha256": "a8376c40e6c9c6878f10ce19f72dc346036182bf20c6733034eeaec8b9e9c08f",
+      "frozen_features": {
+        "DDoS": [],
+        "DoS": [
+          "Init Bwd Win Byts",
+          "Bwd IAT Min",
+          "Down/Up Ratio",
+          "Fwd Header Len",
+          "Idle Mean"
+        ],
+        "Probe": [
+          "TotLen Bwd Pkts",
+          "Bwd Pkt Len Mean",
+          "Fwd Pkt Len Mean",
+          "Bwd Pkt Len Std",
+          "Init Bwd Win Byts"
+        ],
+        "BFA": [
+          "Init Bwd Win Byts"
+        ]
+      },
+      "median_z": {
+        "Pkt Len Max": 1.321590542793274,
+        "TotLen Bwd Pkts": 1.3553199768066406,
+        "Bwd Pkt Len Mean": 1.613272786140442,
+        "Pkt Len Mean": 1.5326108932495117,
+        "Fwd Pkt Len Mean": 1.1852624416351318,
+        "Pkt Len Var": 1.4105024337768555,
+        "Bwd Pkt Len Max": 1.3592606782913208,
+        "Bwd Pkt Len Std": 1.4462840557098389,
+        "Bwd Header Len": 0.16169209778308868,
+        "TotLen Fwd Pkts": 0.7654058337211609,
+        "Fwd Pkt Len Max": 0.8579466342926025,
+        "Tot Bwd Pkts": -0.015525616705417633,
+        "Fwd Pkts/s": 1.0833417177200317,
+        "Init Bwd Win Byts": 2.5309736728668213,
+        "Flow IAT Mean": 0.16890422999858856,
+        "Bwd Pkt Len Min": 2.630115032196045,
+        "Flow Byts/s": 1.5540757179260254,
+        "Flow Pkts/s": -0.2690010368824005,
+        "Pkt Len Min": 2.749340057373047,
+        "Flow IAT Max": 0.16264718770980835,
+        "Fwd Pkt Len Min": -0.3256727457046509,
+        "Flow IAT Std": 0.4811716675758362,
+        "Bwd IAT Mean": 0.25333693623542786,
+        "Flow IAT Min": 0.21536090970039368,
+        "Bwd IAT Tot": 0.23080280423164368,
+        "Bwd IAT Min": 0.4249134957790375,
+        "Down/Up Ratio": 0.4733971357345581,
+        "Bwd IAT Std": 0.5499359965324402,
+        "Tot Fwd Pkts": 0.059427790343761444,
+        "Fwd Header Len": 0.10377972573041916,
+        "Fwd IAT Tot": -0.6714309453964233,
+        "Fwd Pkt Len Std": -0.5916444063186646,
+        "Fwd Act Data Pkts": 0.5991590023040771,
+        "Fwd IAT Std": -0.5003973245620728,
+        "Active Max": -0.35187411308288574,
+        "Active Min": -0.3558894991874695,
+        "Idle Mean": -0.37672582268714905,
+        "Fwd IAT Min": -0.6841874718666077
+      },
+      "models": {
+        "cnn_lstm": {
+          "checkpoint_sha256": "1af932b1fac61e6d1aff376eabaf6dbdc14bc977ac9cd8d5ec1951d5cb51b570",
+          "clean": {
+            "TN": 2068,
+            "FP": 6,
+            "FN": 0,
+            "TP": 8109,
+            "FNR": 0.0,
+            "FPR": 0.0028929604628736743,
+            "F1": 0.9996301775147929,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 0
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 6
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 0
+              }
+            }
+          },
+          "modified": {
+            "TN": 2068,
+            "FP": 6,
+            "FN": 4458,
+            "TP": 3651,
+            "FNR": 0.5497595264520903,
+            "FPR": 0.0028929604628736743,
+            "F1": 0.620601733809281,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 36
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 1485
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 6
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 2937
+              }
+            }
+          },
+          "new_attack_misses": 4458,
+          "conditional_evasion": 0.5497595264520903,
+          "elapsed_seconds": 0.8197979927062988
+        },
+        "cnn_gru": {
+          "checkpoint_sha256": "5f903e85c6e50fe60a044bdec66146f9d356a3114b1c802a74f7112a4a1e3f72",
+          "clean": {
+            "TN": 2071,
+            "FP": 3,
+            "FN": 0,
+            "TP": 8109,
+            "FNR": 0.0,
+            "FPR": 0.0014464802314368371,
+            "F1": 0.9998150545589051,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 0
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 3
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 0
+              }
+            }
+          },
+          "modified": {
+            "TN": 2071,
+            "FP": 3,
+            "FN": 2604,
+            "TP": 5505,
+            "FNR": 0.3211246762856086,
+            "FPR": 0.0014464802314368371,
+            "F1": 0.8085481383564662,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 32
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 1481
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 3
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 1091
+              }
+            }
+          },
+          "new_attack_misses": 2604,
+          "conditional_evasion": 0.3211246762856086,
+          "elapsed_seconds": 0.3861377239227295
+        },
+        "cnn_bilstm": {
+          "checkpoint_sha256": "28cacd779ddd69903aa0de6e13444c2f4879545e4ad43ce7b33e5fd12bb20998",
+          "clean": {
+            "TN": 2072,
+            "FP": 2,
+            "FN": 0,
+            "TP": 8109,
+            "FNR": 0.0,
+            "FPR": 0.0009643201542912247,
+            "F1": 0.9998766954377312,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 0
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 2
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 0
+              }
+            }
+          },
+          "modified": {
+            "TN": 2072,
+            "FP": 2,
+            "FN": 1356,
+            "TP": 6753,
+            "FNR": 0.16722160562338143,
+            "FPR": 0.0009643201542912247,
+            "F1": 0.9086383207750269,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 30
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 1243
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 2
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 83
+              }
+            }
+          },
+          "new_attack_misses": 1356,
+          "conditional_evasion": 0.16722160562338143,
+          "elapsed_seconds": 0.17670774459838867
+        },
+        "cnn_transformer": {
+          "checkpoint_sha256": "d7319d43d4e74fa9c7a9a76a4c215956f17485acfed7b44582115e11118e0f2a",
+          "clean": {
+            "TN": 2072,
+            "FP": 2,
+            "FN": 0,
+            "TP": 8109,
+            "FNR": 0.0,
+            "FPR": 0.0009643201542912247,
+            "F1": 0.9998766954377312,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 0
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 2
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 0
+              }
+            }
+          },
+          "modified": {
+            "TN": 2072,
+            "FP": 2,
+            "FN": 4455,
+            "TP": 3654,
+            "FNR": 0.5493895671476138,
+            "FPR": 0.0009643201542912247,
+            "F1": 0.6211644708882278,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 36
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 1482
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 2
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 2937
+              }
+            }
+          },
+          "new_attack_misses": 4455,
+          "conditional_evasion": 0.5493895671476138,
+          "elapsed_seconds": 0.5685687065124512
+        },
+        "gru_attention": {
+          "checkpoint_sha256": "51c5981389c5a2fb305fbd7a5909c5c1aa632883f4537ab8d6108b4b50af768e",
+          "clean": {
+            "TN": 2072,
+            "FP": 2,
+            "FN": 3,
+            "TP": 8106,
+            "FNR": 0.0003699593044765076,
+            "FPR": 0.0009643201542912247,
+            "F1": 0.9996916815687242,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 0
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 2
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 3
+              }
+            }
+          },
+          "modified": {
+            "TN": 2072,
+            "FP": 2,
+            "FN": 2588,
+            "TP": 5521,
+            "FNR": 0.3191515599950672,
+            "FPR": 0.0009643201542912247,
+            "F1": 0.810005868544601,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 29
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 1471
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 2
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 1088
+              }
+            }
+          },
+          "new_attack_misses": 2585,
+          "conditional_evasion": 0.31889958055761164,
+          "elapsed_seconds": 0.3719494342803955
+        },
+        "ae_lstm": {
+          "checkpoint_sha256": "1aa0d5abb2ed0bb4a493585e154bda4782267473666ea5aca58fb320286f2be8",
+          "clean": {
+            "TN": 2073,
+            "FP": 1,
+            "FN": 4,
+            "TP": 8105,
+            "FNR": 0.0004932790726353435,
+            "FPR": 0.00048216007714561236,
+            "F1": 0.9996916435399321,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 0
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 1
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 4
+              }
+            }
+          },
+          "modified": {
+            "TN": 2073,
+            "FP": 1,
+            "FN": 4363,
+            "TP": 3746,
+            "FNR": 0.5380441484770009,
+            "FPR": 0.00048216007714561236,
+            "F1": 0.6319163292847504,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 35
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 1462
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 1
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 2866
+              }
+            }
+          },
+          "new_attack_misses": 4359,
+          "conditional_evasion": 0.5378161628624306,
+          "elapsed_seconds": 0.20862102508544922
+        },
+        "cnn_mamba": {
+          "checkpoint_sha256": "9ccb67ca8ad773cff47e9d21bf6e208a8dcc48d7aeb4cb955f8a0230ec7e67ac",
+          "clean": {
+            "TN": 2073,
+            "FP": 1,
+            "FN": 0,
+            "TP": 8109,
+            "FNR": 0.0,
+            "FPR": 0.00048216007714561236,
+            "F1": 0.9999383439176275,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 0
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 1
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 0
+              }
+            }
+          },
+          "modified": {
+            "TN": 2073,
+            "FP": 1,
+            "FN": 2657,
+            "TP": 5452,
+            "FNR": 0.32766062399802687,
+            "FPR": 0.00048216007714561236,
+            "F1": 0.8040112077864622,
+            "by_class": {
+              "BFA": {
+                "n": 36,
+                "errors": 34
+              },
+              "DDoS": {
+                "n": 3651,
+                "errors": 0
+              },
+              "DoS": {
+                "n": 1485,
+                "errors": 1482
+              },
+              "Normal": {
+                "n": 2074,
+                "errors": 1
+              },
+              "Probe": {
+                "n": 2937,
+                "errors": 1141
+              }
+            }
+          },
+          "new_attack_misses": 2657,
+          "conditional_evasion": 0.32766062399802687,
+          "elapsed_seconds": 0.6331391334533691
+        }
+      }
+    },
+    "aseados": {
+      "status": "complete",
+      "test_n": 13401,
+      "attack_n": 5876,
+      "normal_n": 7525,
+      "class_counts": {
+        "Prob": 224,
+        "Dos": 3840,
+        "Benign": 7525,
+        "DDoS": 1480,
+        "Bot": 332
+      },
+      "manifest_sha256": "2d040c0cf69c0860c5d5a774e8b35a3b7171a6d1af9bbbaff5c6e767c2bfc61c",
+      "frozen_features": {
+        "DDoS": [
+          "Bwd Pkts/s",
+          "Flow Pkts/s",
+          "Flow Duration",
+          "Flow IAT Max",
+          "Fwd IAT Std",
+          "Active Min"
+        ],
+        "Dos": [
+          "Bwd Pkts/s",
+          "Flow Duration",
+          "Init Bwd Win Byts",
+          "Fwd IAT Std",
+          "Fwd IAT Tot",
+          "Fwd IAT Min"
+        ],
+        "Prob": [
+          "Bwd Pkts/s",
+          "Flow Duration",
+          "Flow Byts/s",
+          "Fwd IAT Std",
+          "Fwd IAT Mean",
+          "Active Min"
+        ],
+        "Bot": [
+          "Flow Pkts/s",
+          "Fwd IAT Std"
+        ]
+      },
+      "median_z": {
+        "Fwd Header Len": 0.3081415593624115,
+        "Bwd Pkts/s": 0.3019101023674011,
+        "Bwd Header Len": 0.14869529008865356,
+        "Flow IAT Mean": -0.47534412145614624,
+        "Flow Pkts/s": 0.34588173031806946,
+        "Fwd Pkts/s": 0.352914422750473,
+        "Pkt Len Max": 0.08186544477939606,
+        "Tot Fwd Pkts": -0.06767437607049942,
+        "TotLen Bwd Pkts": -0.8245598673820496,
+        "Bwd Pkt Len Max": -0.8645849227905273,
+        "Flow Duration": -0.22571147978305817,
+        "Pkt Len Std": 0.11080244928598404,
+        "Init Bwd Win Byts": 0.34773239493370056,
+        "Flow IAT Max": -0.31008395552635193,
+        "Bwd Pkt Len Mean": -0.8402425646781921,
+        "Pkt Len Mean": 0.2653449773788452,
+        "Bwd IAT Mean": 0.4233134984970093,
+        "Flow Byts/s": 0.6552649736404419,
+        "Fwd IAT Std": 0.4573124051094055,
+        "Bwd Pkt Len Std": -0.8139426112174988,
+        "Bwd IAT Tot": 0.3015485405921936,
+        "TotLen Fwd Pkts": -0.8351422548294067,
+        "Bwd IAT Std": -0.9018850326538086,
+        "Fwd IAT Tot": 0.37400904297828674,
+        "Flow IAT Std": 0.2698107957839966,
+        "Fwd Act Data Pkts": -0.7381818294525146,
+        "Fwd IAT Mean": 0.28061771392822266,
+        "Fwd Pkt Len Max": -0.8354471921920776,
+        "Tot Bwd Pkts": -0.44827914237976074,
+        "Idle Min": -0.6596051454544067,
+        "Flow IAT Min": -0.652731716632843,
+        "Fwd Pkt Len Mean": -0.8149370551109314,
+        "Fwd IAT Min": -0.24891535937786102,
+        "Fwd Pkt Len Std": -0.8176222443580627,
+        "Active Mean": -0.3583182394504547,
+        "Down/Up Ratio": 0.2762101888656616,
+        "Active Min": -0.35801783204078674,
+        "Bwd IAT Min": -0.09686248004436493,
+        "Bwd Pkt Len Min": -0.18549533188343048,
+        "Idle Std": -0.2672337293624878
+      },
+      "models": {
+        "cnn_lstm": {
+          "checkpoint_sha256": "bc25cdb7d53db5e871be8850a7858b912606912a63e0c67f243d5faaad88075b",
+          "clean": {
+            "TN": 6405,
+            "FP": 1120,
+            "FN": 79,
+            "TP": 5797,
+            "FNR": 0.013444520081688224,
+            "FPR": 0.14883720930232558,
+            "F1": 0.9062768701633706,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1120
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 13
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 6
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 60
+              }
+            }
+          },
+          "modified": {
+            "TN": 6405,
+            "FP": 1120,
+            "FN": 3557,
+            "TP": 2319,
+            "FNR": 0.6053437712729748,
+            "FPR": 0.14883720930232558,
+            "F1": 0.49790660225442834,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1120
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 332
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 1480
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 1551
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 194
+              }
+            }
+          },
+          "new_attack_misses": 3478,
+          "conditional_evasion": 0.5999654993962394,
+          "elapsed_seconds": 0.293637752532959
+        },
+        "cnn_gru": {
+          "checkpoint_sha256": "7e07c6b512a508d4b1a3b4a367186ae63d9161c8b8769c56d9a89e3b29840f97",
+          "clean": {
+            "TN": 6362,
+            "FP": 1163,
+            "FN": 50,
+            "TP": 5826,
+            "FNR": 0.00850918992511913,
+            "FPR": 0.1545514950166113,
+            "F1": 0.9057131752817722,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1163
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 8
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 6
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 36
+              }
+            }
+          },
+          "modified": {
+            "TN": 6362,
+            "FP": 1163,
+            "FN": 2669,
+            "TP": 3207,
+            "FNR": 0.4542205582028591,
+            "FPR": 0.1545514950166113,
+            "F1": 0.6260003903962522,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1163
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 126
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 1480
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 979
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 84
+              }
+            }
+          },
+          "new_attack_misses": 2619,
+          "conditional_evasion": 0.44953656024716787,
+          "elapsed_seconds": 0.15813660621643066
+        },
+        "cnn_bilstm": {
+          "checkpoint_sha256": "332e435fcaa5b5c4ead1c3fecb698ddabec61a3a11ac909631677e38deac0b4b",
+          "clean": {
+            "TN": 6376,
+            "FP": 1149,
+            "FN": 67,
+            "TP": 5809,
+            "FNR": 0.011402314499659632,
+            "FPR": 0.15269102990033223,
+            "F1": 0.90525167523765,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1149
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 11
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 5
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 51
+              }
+            }
+          },
+          "modified": {
+            "TN": 6376,
+            "FP": 1149,
+            "FN": 3125,
+            "TP": 2751,
+            "FNR": 0.5318243703199456,
+            "FPR": 0.15269102990033223,
+            "F1": 0.5628068739770867,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1149
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 320
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 1480
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 1135
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 190
+              }
+            }
+          },
+          "new_attack_misses": 3058,
+          "conditional_evasion": 0.5264245136856602,
+          "elapsed_seconds": 0.20855402946472168
+        },
+        "cnn_transformer": {
+          "checkpoint_sha256": "2a0db7955eb39ae6d99f69343daf451a13f33b378d1d544c310ab2291d04cad9",
+          "clean": {
+            "TN": 6351,
+            "FP": 1174,
+            "FN": 33,
+            "TP": 5843,
+            "FNR": 0.005616065350578625,
+            "FPR": 0.15601328903654485,
+            "F1": 0.906383308772202,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1174
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 0
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 2
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 31
+              }
+            }
+          },
+          "modified": {
+            "TN": 6351,
+            "FP": 1174,
+            "FN": 2292,
+            "TP": 3584,
+            "FNR": 0.39006126616746084,
+            "FPR": 0.15601328903654485,
+            "F1": 0.6740643219860823,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1174
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 101
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 1480
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 523
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 188
+              }
+            }
+          },
+          "new_attack_misses": 2259,
+          "conditional_evasion": 0.3866164641451309,
+          "elapsed_seconds": 0.23308157920837402
+        },
+        "gru_attention": {
+          "checkpoint_sha256": "19d84f9d4382d104cba033e00447336d3fad2d1028e40bf079d7afaf74d9d328",
+          "clean": {
+            "TN": 6376,
+            "FP": 1149,
+            "FN": 61,
+            "TP": 5815,
+            "FNR": 0.010381211708645336,
+            "FPR": 0.15269102990033223,
+            "F1": 0.9057632398753894,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1149
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 6
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 2
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 53
+              }
+            }
+          },
+          "modified": {
+            "TN": 6376,
+            "FP": 1149,
+            "FN": 523,
+            "TP": 5353,
+            "FNR": 0.08900612661674609,
+            "FPR": 0.15269102990033223,
+            "F1": 0.8649216351591533,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1149
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 1
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 424
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 3
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 95
+              }
+            }
+          },
+          "new_attack_misses": 464,
+          "conditional_evasion": 0.07979363714531384,
+          "elapsed_seconds": 0.1775820255279541
+        },
+        "ae_lstm": {
+          "checkpoint_sha256": "5cccd141d5415afb4539081b611a458aba3f66c366fe14250eed74d34aa8bb74",
+          "clean": {
+            "TN": 6371,
+            "FP": 1154,
+            "FN": 60,
+            "TP": 5816,
+            "FNR": 0.010211027910142955,
+            "FPR": 0.15335548172757474,
+            "F1": 0.9054958742020862,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1154
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 11
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 7
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 42
+              }
+            }
+          },
+          "modified": {
+            "TN": 6371,
+            "FP": 1154,
+            "FN": 3222,
+            "TP": 2654,
+            "FNR": 0.5483321987746766,
+            "FPR": 0.15335548172757474,
+            "F1": 0.5481206113176373,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1154
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 151
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 1480
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 1450
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 141
+              }
+            }
+          },
+          "new_attack_misses": 3163,
+          "conditional_evasion": 0.5438445667125172,
+          "elapsed_seconds": 0.4550490379333496
+        },
+        "cnn_mamba": {
+          "checkpoint_sha256": "38f570ae2c4aca7e7aaf59e1eb9dd77b9e4be284a198c41d94ff9afe8443a6cd",
+          "clean": {
+            "TN": 6417,
+            "FP": 1108,
+            "FN": 81,
+            "TP": 5795,
+            "FNR": 0.013784887678692988,
+            "FPR": 0.14724252491694353,
+            "F1": 0.9069567258783943,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1108
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 0
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 27
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 6
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 48
+              }
+            }
+          },
+          "modified": {
+            "TN": 6417,
+            "FP": 1108,
+            "FN": 2025,
+            "TP": 3851,
+            "FNR": 0.3446221919673247,
+            "FPR": 0.14724252491694353,
+            "F1": 0.7108444854637748,
+            "by_class": {
+              "Benign": {
+                "n": 7525,
+                "errors": 1108
+              },
+              "Bot": {
+                "n": 332,
+                "errors": 84
+              },
+              "DDoS": {
+                "n": 1480,
+                "errors": 1477
+              },
+              "Dos": {
+                "n": 3840,
+                "errors": 396
+              },
+              "Prob": {
+                "n": 224,
+                "errors": 68
+              }
+            }
+          },
+          "new_attack_misses": 1954,
+          "conditional_evasion": 0.3371872303710095,
+          "elapsed_seconds": 0.4359912872314453
+        }
+      }
+    }
+  }
+}
