@@ -61,19 +61,4 @@ historical weights. The original training uses all dataset labels; the attack ev
 to four attack categories and benign windows. Features are replaced at every window position;
 Init Bwd Win Byts is modified only at TCP positions, using the TCP-benign training median.
 
-## Scientific boundaries
-- Models are simplified architecture-inspired implementations, not exact literature replications.
-- Labels condition the offline intervention; this does not establish attacker knowledge in deployment.
-- The held-out test data were historically examined in earlier experiments: this is not a fresh
-  confirmatory test. Overlapping windows are correlated. One search/training seed was used.
-- There is no packet-realizability, attacker-control or attack-functionality validation.
-- Defenses are tested against fixed source-model feature sets, not adaptive post-defense search.
-- FNR includes pre-existing misses. Conditional evasion is separately saved in the transfer report.
-- Search query budgets differ between beam and greedy ablations; do not infer equal-query superiority.
-- Cross-model transfer does not imply cross-dataset transfer.
 
-## Data availability and assistance
-Original datasets remain with their providers; derived numeric results and index files are supplied
-here. No claim is made that all external comparison code is public. Code packaging, documentation,
-English translation and figure preparation used AI assistance with author oversight; authors remain
-responsible for checking the scientific content. Retain the original experimental records.
