@@ -1,0 +1,58 @@
+[
+  {
+    "figure": 1,
+    "source_sha256": "9c3d1db49859855d0738fdf744a72f039ec9cb51ed17c5a02d93e666369e7092",
+    "check": "Only colours changed before uniform scaling; source data geometry, text positions, ticks and legend offsets retained",
+    "width_cm": 9,
+    "text": "vector outlines",
+    "png_dpi": 1000
+  },
+  {
+    "figure": 2,
+    "source_sha256": "225f7c9fbbea59e1ac33e4bebcc7e9b8813979b339c0fa5d6ae7272bbccc3d75",
+    "check": "Only colours changed before uniform scaling; source data geometry, text positions, ticks and legend offsets retained",
+    "width_cm": 9,
+    "text": "vector outlines",
+    "png_dpi": 1000
+  },
+  {
+    "figure": 3,
+    "source_sha256": "30b8efa8363ba6ed4f9ca3b312d7919e40da4b47b276916598cec78426e4f41b",
+    "check": "Only colours changed before uniform scaling; source data geometry, text positions, ticks and legend offsets retained",
+    "width_cm": 9,
+    "text": "vector outlines",
+    "png_dpi": 1000
+  },
+  {
+    "figure": 4,
+    "source_sha256": "97d2b3b435c7153fd6af422699004d91fdab3b71e2536bcc3eb81813235758e5",
+    "check": "Only colours changed before uniform scaling; source data geometry, text positions, ticks and legend offsets retained",
+    "width_cm": 9,
+    "text": "vector outlines",
+    "png_dpi": 1000
+  },
+  {
+    "figure": 5,
+    "source_sha256": "b58badca82ea5856898c3701669abf620915778b6b75ce4046ba9139c44fca9e",
+    "check": "Only colours changed before uniform scaling; source data geometry, text positions, ticks and legend offsets retained",
+    "width_cm": 9,
+    "text": "vector outlines",
+    "png_dpi": 1000
+  },
+  {
+    "figure": 6,
+    "source_sha256": "09e6f08f5e9564608f798df84e35be8a4fb31577db0e152cffd8e89ce1281c41",
+    "check": "Only colours changed before uniform scaling; source data geometry, text positions, ticks and legend offsets retained",
+    "width_cm": 9,
+    "text": "vector outlines",
+    "png_dpi": 1000
+  },
+  {
+    "figure": 7,
+    "source_sha256": "ed2a98f13e07b37bb2a1e85aaaa8c33505f843f50030a62e9d1caf8e56295e45",
+    "check": "Only colours changed before uniform scaling; source data geometry, text positions, ticks and legend offsets retained",
+    "width_cm": 9,
+    "text": "vector outlines",
+    "png_dpi": 1000
+  }
+]

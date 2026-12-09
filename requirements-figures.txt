@@ -1,0 +1,4 @@
+lxml>=6.0
+fonttools>=4.60
+reportlab>=4.4
+svglib>=2.0

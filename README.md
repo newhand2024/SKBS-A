@@ -61,4 +61,24 @@ historical weights. The original training uses all dataset labels; the attack ev
 to four attack categories and benign windows. Features are replaced at every window position;
 Init Bwd Win Byts is modified only at TCP positions, using the TCP-benign training median.
 
+### Colour publication figures (9 December 2026)
 
+The new colour versions of Figures 1–7 are in [`figures/color/`](figures/color/),
+as PDF/SVG vectors and 1000-dpi PNGs at 9 cm width. Earlier monochrome versions
+remain unchanged in `figures/`. English labels, plotted values, flow geometry,
+Figure 3 inward ticks and the increased legend spacing are retained. Text in
+the colour vectors is converted to outlines for portability.
+
+To reproduce the colour exports from the original vector assets:
+```
+pip install -r requirements-figures.txt
+python scripts/draw_publication_color.py --font /path/to/times.ttf
+```
+On Windows, the script defaults to `C:/Windows/Fonts/times.ttf`. The font is not
+redistributed. Install Poppler separately and ensure `pdftoppm` is on PATH for
+PNG export. Use `--out`, `--width-cm` and `--png-dpi` to override output settings.
+For matching text outlines, use Times New Roman; another supplied font may change
+text appearance. This script deterministically recolours supplied SVG geometry;
+it does not invent data or use a text-to-image generation model. Structural
+assertions check that only colours change before uniform scaling/text outlining.
+Use `scripts/plot_results.py` for fresh data-driven statistical chart renderings.
