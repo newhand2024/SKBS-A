@@ -16,10 +16,7 @@ InSDN / ASEADOS-SDN-IoT experimental outputs.
 Run `python scripts/plot_results.py` to regenerate English FNR charts from the
 released reports in `generated_figures/` (layout may differ from the publication assets).
 
-External attack/defense comparison implementations and their checkpoints are intentionally
-not included. Their absence means the full comparison study is not reproduced by this repository.
-No original CSV/PCAP, credentials, private SSH launchers or manuscript files are distributed.
-No software license has yet been selected; public visibility does not grant an open-source license.
+
 
 ## Recorded results (attack-class metrics, percentages)
 CNN-LSTM SKBS-A FNR: InSDN 54.97595; ASEADOS 60.53438.
