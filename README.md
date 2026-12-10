@@ -23,7 +23,7 @@ CNN-LSTM SKBS-A FNR: InSDN 54.97595; ASEADOS 60.53438.
 Consistency defense CNN-LSTM FNR: InSDN 0.71525; ASEADOS 0.11913 (see reports for precision).
 The JSON/NPZ/CSV files are authoritative for this release, rather than rounded manuscript values.
 Run `python scripts/verify_results.py` to recalculate recorded confusion-matrix metrics
-without obtaining raw traffic or running training. This verifies saved outputs, not model validity.
+without obtaining raw traffic or running training. 
 
 ## Installation and reproduction
 Use Python 3.10+ and install `pip install -r requirements.txt` in a virtual environment.
